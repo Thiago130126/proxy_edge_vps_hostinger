@@ -35,6 +35,6 @@ jobs:
           cd /opt/proxy_edge
           git pull --ff-only origin main
           docker compose up -d
-          docker compose exec -T proxy_reverso nginx -t
-          docker compose exec -T proxy_reverso nginx -s reload
+          docker compose exec -T proxy_reverso nginx -t < /dev/null
+          docker compose exec -T proxy_reverso nginx -s reload < /dev/null
           EOF
