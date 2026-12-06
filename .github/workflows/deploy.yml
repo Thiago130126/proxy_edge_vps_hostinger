@@ -7,7 +7,7 @@ on:
 
 concurrency:
   group: deploy-edge
-  cancel-in-progres: false
+  cancel-in-progress: false
 
 jobs:
   deploy:
